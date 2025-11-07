@@ -407,7 +407,7 @@ Both preprocessors generate ML-ready datasets with:
 
 ---
 
-**Author**: Senior Data Scientist - Maternal Mind FYP Project  
+**Maternal Mind FYP Project**  
 **Date**: November 2025  
 **Purpose**: Maternal healthcare ML preprocessing pipeline
 
