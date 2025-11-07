@@ -1,0 +1,21 @@
+feature,type,description
+Age,numeric,Age in years
+SystolicBP,numeric,Systolic Blood Pressure
+DiastolicBP,numeric,Diastolic Blood Pressure
+BS,numeric,Blood Sugar level
+BodyTemp,numeric,Body Temperature
+HeartRate,numeric,Heart Rate
+PulsePressure,numeric,Pulse Pressure
+MeanArterialPressure,numeric,Mean Arterial Pressure
+BP_Category,numeric,"BP Category (0:Normal, 1:Elevated, 2:Hypertension)"
+BS_Category,numeric,"BS Category (0:Normal, 1:Prediabetic, 2:Diabetic)"
+Age_Category,numeric,"Age Category (0:<18, 1:18-24, 2:25-34, 3:35-44, 4:45+)"
+Temp_Category,numeric,Temperature Category
+HR_Category,numeric,Heart Rate Category
+CardiovascularRisk,numeric,Cardiovascular Risk Score
+MetabolicRisk,numeric,Metabolic Risk Score
+PhysiologicalStress,numeric,Physiological Stress Score
+Age_BP_Interaction,numeric,Age-BP Interaction
+BS_Age_Interaction,numeric,BS-Age Interaction
+MultiSystemRisk,numeric,Multi-System Risk Count
+MaternalRiskScore,numeric,Overall Maternal Risk Score

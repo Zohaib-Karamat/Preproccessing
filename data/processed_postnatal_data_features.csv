@@ -1,0 +1,23 @@
+feature,type
+Age_Numeric,numeric
+Hour,numeric
+DayOfWeek,numeric
+Feeling sad or Tearful_Encoded,numeric
+Irritable towards baby & partner_Encoded,numeric
+Trouble sleeping at night_Encoded,numeric
+Problems concentrating or making decision_Encoded,numeric
+Overeating or loss of appetite_Encoded,numeric
+Feeling anxious_Encoded,numeric
+Feeling of guilt_Encoded,numeric
+Problems of bonding with baby_Encoded,numeric
+Suicide attempt_Encoded,numeric
+emotional_symptoms,numeric
+behavioral_symptoms,numeric
+cognitive_symptoms,numeric
+bonding_symptoms,numeric
+total_symptoms,numeric
+age_risk,numeric
+late_night_response,numeric
+weekend_response,numeric
+sadness_bonding_interaction,numeric
+anxiety_irritability_interaction,numeric
